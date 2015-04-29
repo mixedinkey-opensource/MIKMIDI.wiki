@@ -43,9 +43,13 @@ You can use [CocoaPods](http://cocoapods.org) to add MIKMIDI to your project. In
     ````ruby
     pod 'MIKMIDI'
     ````
-
 2. In your project directory, run `pod update`
 3. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>`, etc. to any of your target's source files and begin using MIKMIDI.
+
+Note: If your project is in Swift, you will have to do one of the following to use the MIKMIDI CocoaPod:
+
+- Tell CocoaPods to build pods as frameworks instead of static libraries. See [here](http://blog.cocoapods.org/CocoaPods-0.36/). This is the preferred approach.
+- Add an Objective-C bridging header to your project and `#import <MIKMIDI/MIKMIDI.h>` there. See [here].(http://michal.codes/integrating-cocoapods-with-a-swift-project/)
 
 ## Manually from source
 
