@@ -13,9 +13,8 @@ Xcode sub-projects allow your project to use and build MIKMIDI as an implicit de
     ```
 2. Drag `Frameworks/MIKMIDI/Framework/MIKMIDI.xcodeproj` into your existing Xcode project
 3. Navigate to your project's settings, then select the target you wish to add MIKMIDI to
-4. Navigate to **Build Phases** and expand the **Link Binary With Libraries** section
-5. Click the **+** and find MIKMIDI.framework.
-6. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>` (Objective-C) or `import MIKMIDI` (Swift) to any of your target's source files and begin using MIKMIDI.
+4. In the Embedded Binaries section, click the **+** and find MIKMIDI.framework.
+5. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>` (Objective-C) or `import MIKMIDI` (Swift) to any of your target's source files and begin using MIKMIDI.
 
 ## Carthage
 
