@@ -43,7 +43,8 @@ You can use [CocoaPods](http://cocoapods.org) to add MIKMIDI to your project. In
     pod 'MIKMIDI'
     ````
 2. In your project directory, run `pod update`
-3. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>`, etc. to any of your target's source files and begin using MIKMIDI.
+3. Open the .xcworkspace file that CocoaPods created (not the .xcodeproj file).
+4. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>`, etc. to any of your app's source files and begin using MIKMIDI.
 
 Note: If your project is in Swift, you will have to do one of the following to use the MIKMIDI CocoaPod:
 
@@ -52,7 +53,7 @@ Note: If your project is in Swift, you will have to do one of the following to u
 
 ## Manually from source
 
-If you don't want to use CocoaPods or use an Xcode subproject, you can add MIKMIDI's source directly to your project.
+If you don't want to use CocoaPods or use an Xcode subproject, you can add MIKMIDI's source directly to your project. For various reasons, using this method to install MIKMIDI is discouraged. Instructions are provided here mostly for the sake for completeness.
 
 1. Add MIKMIDI to your project as a Git submodule:
 
