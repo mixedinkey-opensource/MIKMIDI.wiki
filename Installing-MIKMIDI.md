@@ -30,7 +30,7 @@ github "mixedinkey-opensource/MIKMIDI"
 3. In your project directory, run `carthage update`
 4. Find MIKMIDI.framework in `Carthage/Build/Mac` or 'Carthage/Build/iOS'.
 5. Navigate to your project's settings, then select the target you wish to add MIKMIDI to.
-6. On the General tab, drag MIKMIDI.framework from Finder into the "Embedded Binaries" section.
+6. On the General tab, drag MIKMIDI.framework from Finder into the "Embedded Binaries" section. Make sure the "Copy items if needed" option is *checked*.
 7. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>` (Objective-C) or `import MIKMIDI` (Swift) to any of your target's source files and begin using MIKMIDI.
 
 ## Using CocoaPods
@@ -51,9 +51,22 @@ Note: If your project is in Swift, you will have to do one of the following to u
 - Tell CocoaPods to build pods as frameworks instead of static libraries. See [here](http://blog.cocoapods.org/CocoaPods-0.36/). This is the preferred approach.
 - Add an Objective-C bridging header to your project and `#import <MIKMIDI/MIKMIDI.h>` there. See [here].(http://michal.codes/integrating-cocoapods-with-a-swift-project/)
 
+## Pre-built Framework
+
+The [Releases](https://github.com/mixedinkey-opensource/MIKMIDI/releases) section of the MIKMIDI GitHub page also includes downloadable pre-built frameworks for each release of MIKMIDI.
+
+1. Download MIKMIDI.framework.zip from the Downloads section of the [latest release](https://github.com/mixedinkey-opensource/MIKMIDI/releases/latest) of MIKMIDI.
+2. Unzip MIKMIDI.framework.zip after downloading it.
+3. Inside the resulting folder, are folders called "iOS" and "Mac". Navigate into the appropriate one for your project. Inside, you'll find MIKMIDI.framework.
+4. Navigate to your project's settings, then select the target you wish to add MIKMIDI to.
+5. On the General tab, drag MIKMIDI.framework from Finder into the "Embedded Binaries" section. Make sure the "Copy items if needed" option is *checked*.
+6. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>` (Objective-C) or `import MIKMIDI` (Swift) to any of your target's source files and begin using MIKMIDI.
+
 ## Manually from source
 
-If you don't want to use CocoaPods or use an Xcode subproject, you can add MIKMIDI's source directly to your project. For various reasons, using this method to install MIKMIDI is discouraged. Instructions are provided here mostly for the sake for completeness.
+**WARNING:** For various reasons, using this method to install MIKMIDI is **very strongly** discouraged. In a future release of MIKMIDI, this method will become entirely unsupported. Instructions are provided here mostly for the sake for completeness.
+
+If you don't want to use CocoaPods, Carthage, an Xcode subproject, or a pre-built framework, you can add MIKMIDI's source directly to your project.
 
 1. Add MIKMIDI to your project as a Git submodule:
 
@@ -63,6 +76,7 @@ If you don't want to use CocoaPods or use an Xcode subproject, you can add MIKMI
     $ git commit -m "Added MIKMIDI submodule"
     ```
 2. Drag `ThirdParty/MIKMIDI/Source` into your Xcode project, and ensure that you add it to the targets that you wish to use it with.
-3. You should now be able to add `#import "MIKMIDI.h"`, etc. to any of your target's source files and begin using MIKMIDI.
+(3. If your project uses Swift, add `#import MIKMIDI.h` to your project's bridging header.)
+4. You should now be able to add `#import "MIKMIDI.h"`, etc. to any of your target's Objective-C source files and begin using MIKMIDI.
 
 > **Note** Please be aware that if you've set Xcode's **Link Frameworks Automatically** to **No** then you will need to manually link your target with CoreMIDI.framework, AudioUnit.framework, AudioToolbox.framework. Additionally, in iOS projects, regardless of this setting, you will need to link with libxml.dylib.
