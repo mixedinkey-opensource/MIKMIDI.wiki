@@ -48,18 +48,18 @@ You can use [CocoaPods](http://cocoapods.org) to add MIKMIDI to your project. In
 
 Note: If your project is in Swift, you will have to do one of the following to use the MIKMIDI CocoaPod:
 
-- Tell CocoaPods to build pods as frameworks instead of static libraries. See [here](http://blog.cocoapods.org/CocoaPods-0.36/). This is the preferred approach.
+- Tell CocoaPods to build pods as frameworks instead of static libraries. See [here](http://blog.cocoapods.org/CocoaPods-0.36/). This is the preferred approach and is the default in recent versions of CocoaPods.
 - Add an Objective-C bridging header to your project and `#import <MIKMIDI/MIKMIDI.h>` there. See [here].(http://michal.codes/integrating-cocoapods-with-a-swift-project/)
 
 ## Pre-built Framework
 
 The [Releases](https://github.com/mixedinkey-opensource/MIKMIDI/releases) section of the MIKMIDI GitHub page also includes downloadable pre-built frameworks for each release of MIKMIDI.
 
-1. Download MIKMIDI.framework.zip from the Downloads section of the [latest release](https://github.com/mixedinkey-opensource/MIKMIDI/releases/latest) of MIKMIDI.
-2. Unzip MIKMIDI.framework.zip after downloading it.
+1. Download MIKMIDI-x.y.z.xcframework.zip from the Downloads section of the [latest release](https://github.com/mixedinkey-opensource/MIKMIDI/releases/latest) of MIKMIDI (where x.y.z is the version number, e.g. 1.7.1).
+2. Unzip MIKMIDI-x.y.z.xcframework.zip after downloading it.
 3. Inside the resulting folder, are folders called "iOS" and "Mac". Navigate into the appropriate one for your project. Inside, you'll find MIKMIDI.framework.
 4. Navigate to your project's settings, then select the target you wish to add MIKMIDI to.
-5. On the General tab, drag MIKMIDI.framework from Finder into the "Embedded Binaries" section. Make sure the "Copy items if needed" option is *checked*.
+5. On the General tab, drag MIKMIDI.xcframework from Finder into the "Embedded Binaries" section. Make sure the "Copy items if needed" option is *checked*.
 6. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>` (Objective-C) or `import MIKMIDI` (Swift) to any of your target's source files and begin using MIKMIDI.
 
 ## Manually from source
