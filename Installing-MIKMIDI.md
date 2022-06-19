@@ -27,10 +27,10 @@ Using [Carthage](https://github.com/Carthage/Carthage), you can easily add MIKMI
 github "mixedinkey-opensource/MIKMIDI"
 ```
 
-3. In your project directory, run `carthage update`
-4. Find MIKMIDI.framework in `Carthage/Build/Mac` or 'Carthage/Build/iOS'.
+3. In your project directory, run `carthage update --use-xcframeworks`
+4. Find MIKMIDI.xcframework in `Carthage/Build`.
 5. Navigate to your project's settings, then select the target you wish to add MIKMIDI to.
-6. On the General tab, drag MIKMIDI.framework from Finder into the "Embedded Binaries" section. Make sure the "Copy items if needed" option is *checked*.
+6. On the General tab, drag MIKMIDI.xcframework from Finder into the "Embedded Binaries" section. Make sure the "Copy items if needed" option is *checked*.
 7. You should now be able to add `#import <MIKMIDI/MIKMIDI.h>` (Objective-C) or `import MIKMIDI` (Swift) to any of your target's source files and begin using MIKMIDI.
 
 ## Using CocoaPods
